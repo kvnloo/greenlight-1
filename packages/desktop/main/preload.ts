@@ -1,3 +1,4 @@
+import './bodypad-preload'
 import { contextBridge, ipcRenderer, shell } from 'electron'
 import pkg from '../package.json'
 
